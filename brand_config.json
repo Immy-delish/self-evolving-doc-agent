@@ -1,0 +1,21 @@
+{
+  "company_name": "Acme Corp",
+  "tagline": "Built for the bold.",
+  "colors": {
+    "primary": "003366",
+    "secondary": "FF6600",
+    "accent": "00AAFF",
+    "background": "FFFFFF",
+    "text": "1A1A1A"
+  },
+  "fonts": {
+    "heading": "Calibri",
+    "body": "Calibri",
+    "size_heading": 28,
+    "size_body": 12
+  },
+  "tone": "professional yet bold. Avoid jargon. Be direct and confident.",
+  "logo_text": "ACME",
+  "footer_text": "Confidential — Acme Corp",
+  "preferred_date_format": "%B %d, %Y"
+}
